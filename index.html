@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Auto Dealer</title>
+
+    <meta name="description" content="Jackson Nieporte's Sample Start File with SCSS">
+    <meta name="author" content="Jackson Nieporte">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link href="css/scripts.min.css" rel="stylesheet">
+    <!-- fav icon stuff -->
+     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+</head>
+<body>
+    <div id="headerWrapper">
+        <header>
+            <a href="#">
+            <img src="images/logo1x.png" alt="logo" width="100" height="100" srcset="images/logo2x.png 2x, images/logo3x.png 3x">
+            </a>
+            <h3><a href="tel:18005551234">1-800-555-1234</a></h3>
+        </header>
+    </div>
+
+    <div id="navWrapper">
+        <nav id="theNav">
+            <button id="theButton"></button>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Trucks</a></li>
+                <li><a href="#">Cars</a></li>
+                <li class="active"><a href="#">Service</a></li>
+                <li><a href="#">Login</a></li>
+            </ul>
+        </nav>
+</div> <!-- end of nav wrapper-->
+
+   <div id="mainWrapper">
+    <main>
+        <div class="parentHero">
+            <img src="images/hero.jpg" width="1200" height="500" alt="">
+            <p>Ghost Vehicles</p>
+        </div>
+<h1>Identify Problems</h1>
+
+<div class="cards">
+    <section class="bounce">
+        <img src="images/warning-outline.svg" alt="caution">
+        <p>
+           Red: indicates there is a serious, potentially dangerous issues - you should stop the car when it's safe and get it checked by a professional mechanic. Yellow/Orange: something is wrong that needs to be checked but it's not as urgent as a red light - take extra care and get it looked at when you can. 
+        </p>
+        <button>Learn More</button>
+    </section>
+
+     <section class="pulse">
+        <img src="images/speedometer-outline.svg" alt="speedometer">
+        <p>
+           Speedometer problems are usually caused by electrical or mechanical issues, such as a faulty speed sensor, bad wiring, a blown fuse, a problem with the instrument cluster or the vehicle's ECU, or a broken physical cable in older vehicles. 
+        </p>
+        <button>Learn More</button>
+    </section>
+
+    <section class="spin">
+        <img src="images/aperture.svg" alt="wheel">
+        <p>
+          Common tire problems include under-inflation, over-inflation, uneven tread wear, cracks, bulges, and punctures. These issues can lead to poor handling, reduced fuel efficiency, and potential blowouts.
+        </p>
+        <button>Learn More</button>
+    </section>
+
+    <section class="bounce">
+        <img src="images/mountain.svg" alt="mountain">
+        <p>
+          When your car starts showing signs of trouble—such as unusual noises, dashboard warning lights, or performance issues—the first step is to contact a trusted mechanic. Start by identifying a reputable auto repair shop, either through personal recommendations, online reviews, or local directories.
+        </p>
+        <button>Learn More</button>
+    </section>
+
+</div> <!-- end of cards-->
+
+<div class="reviewWrapper">
+    <h2>What our People Say</h2>
+    <div id="cards"></div>
+</div>
+
+
+
+
+</main>
+   </div> <!-- end of main wrapper -->
+
+
+    <div id="footerWrapper">
+        <footer>
+            <p>&copy; <span id="year">x</span> &bull; Jackson Nieporte</p>
+        </footer>
+    </div>
+
+    <script src="js/scripts.js" type="module"></script>
+
+</body>
+</html>
